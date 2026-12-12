@@ -6,14 +6,14 @@
   <url><loc>https://tingposten.no/bergen/tema/styring/</loc></url>
   <url><loc>https://tingposten.no/bergen/tema/helse/</loc></url>
   <url><loc>https://tingposten.no/bergen/tema/skole/</loc></url>
+  <url><loc>https://tingposten.no/bergen/tema/okonomi/</loc></url>
   <url><loc>https://tingposten.no/bergen/tema/miljo/</loc></url>
   <url><loc>https://tingposten.no/bergen/tema/kultur/</loc></url>
-  <url><loc>https://tingposten.no/bergen/tema/okonomi/</loc></url>
   <url><loc>https://tingposten.no/bergen/tema/samferdsel/</loc></url>
   <url><loc>https://tingposten.no/bergen/30-dager/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://tingposten.no/bergen/30-dager/alle/</loc></url>
-  <url><loc>https://tingposten.no/bergen/30-dager/tema/styring/</loc></url>
   <url><loc>https://tingposten.no/bergen/30-dager/tema/byutvikling/</loc></url>
+  <url><loc>https://tingposten.no/bergen/30-dager/tema/styring/</loc></url>
   <url><loc>https://tingposten.no/bergen/30-dager/tema/skole/</loc></url>
   <url><loc>https://tingposten.no/bergen/30-dager/tema/helse/</loc></url>
   <url><loc>https://tingposten.no/bergen/30-dager/tema/miljo/</loc></url>
@@ -27,8 +27,8 @@
   <url><loc>https://tingposten.no/bergen/i-ar/tema/byutvikling/</loc></url>
   <url><loc>https://tingposten.no/bergen/i-ar/tema/helse/</loc></url>
   <url><loc>https://tingposten.no/bergen/i-ar/tema/skole/</loc></url>
-  <url><loc>https://tingposten.no/bergen/i-ar/tema/samferdsel/</loc></url>
   <url><loc>https://tingposten.no/bergen/i-ar/tema/okonomi/</loc></url>
+  <url><loc>https://tingposten.no/bergen/i-ar/tema/samferdsel/</loc></url>
   <url><loc>https://tingposten.no/bergen/i-ar/tema/miljo/</loc></url>
   <url><loc>https://tingposten.no/bergen/i-ar/tema/kultur/</loc></url>
   <url><loc>https://tingposten.no/bergen/i-ar/tema/annet/</loc></url>
@@ -409,6 +409,7 @@
   <url><loc>https://tingposten.no/bergen/sak/900102/2026-12-10/1207-26/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://tingposten.no/bergen/sak/900102/2026-12-10/1207.1-26/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://tingposten.no/bergen/sak/900102/2026-12-10/1207.2-26/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://tingposten.no/bergen/sak/900102/2026-12-11/1207.3-26/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://tingposten.no/bergen/sak/573969/2026-11-05/372-26/</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://tingposten.no/bergen/sak/573969/2026-11-05/376-26/</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://tingposten.no/bergen/sak/573969/2026-11-05/378-26/</loc><lastmod>2026-11-09</lastmod></url>
@@ -433,7 +434,7 @@
   <url><loc>https://tingposten.no/bergen/sak/573969/2026-11-05/399-26/</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://tingposten.no/bergen/sak/573969/2026-11-05/400-26/</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://tingposten.no/bergen/sak/573969/2026-12-03/404-26/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://tingposten.no/bergen/sak/573969/2026-12-03/409-26/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://tingposten.no/bergen/sak/573969/2026-12-03/409-26/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://tingposten.no/bergen/sak/573969/2026-12-03/415-26/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://tingposten.no/bergen/sak/573969/2026-12-03/416-26/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://tingposten.no/bergen/sak/573969/2026-12-03/419-26/</loc><lastmod>2026-12-10</lastmod></url>
@@ -482,6 +483,7 @@
   <url><loc>https://tingposten.no/bergen/sak/573732/2026-12-02/205-26/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://tingposten.no/bergen/sak/573732/2026-12-02/213-26/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://tingposten.no/bergen/sak/573732/2026-12-02/214-26/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://tingposten.no/bergen/sak/573732/2026-12-10/215-26/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://tingposten.no/bergen/sak/573968/2026-11-04/118-26/</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://tingposten.no/bergen/sak/573968/2026-11-04/119-26/</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://tingposten.no/bergen/sak/573968/2026-11-04/120-26/</loc><lastmod>2026-11-09</lastmod></url>
